@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 
 if [ -z "$1" ]; then
     echo "Finder requires 2 arguments: filesdir is missing."
